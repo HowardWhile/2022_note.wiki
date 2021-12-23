@@ -10,7 +10,5 @@
 
 ---
 
-## [Obsidian](Note/Obsidian.md)
+## [Obsidian](Obsidian.md)
 
-[[Obsidian]]
-[Obsidian](Note/Obsidian.md)
