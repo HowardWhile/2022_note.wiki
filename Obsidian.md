@@ -3,7 +3,7 @@
 
 ![hold on](pic/Obsidian/NASxj6M.gif)
 
-沒問題這樣選擇就可以解決大部分的問題
+沒問題這樣應該可以解決大部分的問題
 
 ![Pasted image 20211223150815](pic/Obsidian/Pasted%20image%2020211223150815.png)
 
@@ -14,6 +14,10 @@
 最好這樣設定
 ![](pic/Pasted%20image%2020211223165604.png)
 ![](pic/Pasted%20image%2020211223165929.png)
+>https://blog.51cto.com/u_15064644/3975230
+---
 
+==ber==
 
+---
 # [Home](Home)
