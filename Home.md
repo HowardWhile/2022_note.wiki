@@ -12,3 +12,4 @@
 
 ## [Obsidian](Obsidian.md)
 
+## [[Obsidian]]
