@@ -11,5 +11,3 @@
 ---
 
 ## [Obsidian](Obsidian.md)
-
-## [[Obsidian]]
