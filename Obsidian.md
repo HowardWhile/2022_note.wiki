@@ -5,7 +5,7 @@
 
 沒問題這樣選擇就可以解決大部分的問題
 
-![Pasted image 20211223150815](pic/Obsidian/Pasted image 20211223150815.png)
+![Pasted image 20211223150815](pic/Obsidian/Pasted%20image%2020211223150815.png)
 
 ---
 
