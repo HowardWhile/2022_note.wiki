@@ -10,4 +10,4 @@
 
 ---
 
-## [Obsidian](Obsidian.md)
+## [Obsidian](Obsidian)
