@@ -7,8 +7,13 @@
 
 ![Pasted image 20211223150815](pic/Obsidian/Pasted image 20211223150815.png)
 
-## 圖片
+---
+
+## 圖片路徑的問題
+
+最好這樣設定
+![](pic/Pasted%20image%2020211223165604.png)
+![](pic/Pasted%20image%2020211223165929.png)
 
 
-
-# [Home](../Home)
+# [Home](Home)
