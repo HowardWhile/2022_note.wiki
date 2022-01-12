@@ -12,11 +12,14 @@
 ## 圖片路徑的問題
 
 最好這樣設定
-![](pic/Pasted%20image%2020211223165604.png)
-![](pic/Pasted%20image%2020211223165929.png)
+![](pic/Obsidian/Pasted%20image%2020211223165604.png)
+![](pic/Obsidian/Pasted%20image%2020211223165929.png)
 >https://blog.51cto.com/u_15064644/3975230
 ---
 
+## 所見即所得
+![](pic/Obsidian/Pasted%20image%2020220112174159.png)
+Ctrl + 眼鏡
 
 
 ---
