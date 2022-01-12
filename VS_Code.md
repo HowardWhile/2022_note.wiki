@@ -3,9 +3,9 @@
 ## VScode的三方比對
 使用這個插件來達成
 
-![image-20220112160240747](pic/VS Code/image-20220112160240747.png)
+![image-20220112160240747](pic/VS_Code/image-20220112160240747.png)
 
-![demo](pic/VS Code/demo.gif)
+![demo](pic/VS_Code/demo.gif)
 
 
 

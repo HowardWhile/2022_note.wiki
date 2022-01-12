@@ -12,4 +12,4 @@
 
 ## [Obsidian](Obsidian)
 
-## [VS Code](VS%20Code)
+## [VS_Code](VS_Code.md)
