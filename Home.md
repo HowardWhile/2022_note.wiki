@@ -13,3 +13,11 @@
 ## [Obsidian](Obsidian)
 
 ## [VS Code](VS_Code)
+
+## [VMware](VMware)
+
+## [Windows](Windows)
+
+## [Database](database)
+
+## [NAS](NAS)
