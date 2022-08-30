@@ -23,3 +23,7 @@
 ## [NAS](NAS)
 
 ## [WebAPI](WebAPI)
+
+## [Windows7](Windows7.md)
+
+## [kafka](kafka.md)

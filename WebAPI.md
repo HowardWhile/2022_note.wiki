@@ -211,7 +211,11 @@ https://ithelp.ithome.com.tw/articles/10198150
 
 https://blog.miniasp.com/post/2022/02/13/How-to-use-JWT-token-based-auth-in-aspnet-core-60
 
+https://ithelp.ithome.com.tw/articles/10242295
 
+https://www.youtube.com/watch?v=v7q3pEK1EA0
+
+https://github.com/patrickgod/JwtWebApiTutorial
 
 ## ASP.net 怎麼設計提供下載檔案的WebAPI
 
