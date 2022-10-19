@@ -201,6 +201,16 @@ https://stackoverflow.com/questions/70332897/how-to-change-default-port-no-of-my
 
 
 
+
+
+### port換了以後偵錯的網頁開不會自動啟動怎麼辦
+
+![image-20221006145528340](pic/WebAPI/image-20221006145528340.png)
+
+
+
+
+
 ## 有關帳號驗證的API設計
 
 https://dotblogs.com.tw/wellwind/2016/11/24/jwt-auth-web-api
