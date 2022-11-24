@@ -432,4 +432,31 @@ New-NetFirewallRule -Name sshd -DisplayName 'OpenSSH Server (sshd)' -Enabled Tru
 
 
 
-##
+## 定時自動刪除檔案
+
+https://pureinfotech.com/delete-files-older-than-days-windows-10/
+
+```bash
+ForFiles /p "D:\Filetime\tmp" /s /d -2 /c "cmd /c del /q @file"
+```
+
+https://techexpert.tips/windows/windows-create-scheduled-task-command-line/
+
+建立每天9點執行的任務
+
+```bash
+SCHTASKS /Create /SC MINUTE /TN "定期清理" /TR "C:\test\test.bat" 
+
+SCHTASKS /Create /SC daily /tn "MYTASK-DAILY-21PM" /TR "C:\test\test.bat" /ST 21:00
+```
+
+
+
+工作排程器
+
+WIN+R
+
+taskschd.msc
+
+
+

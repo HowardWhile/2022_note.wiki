@@ -14,12 +14,45 @@ https://ithelp.ithome.com.tw/articles/10217344
 
 `gl-cnc-vibration`
 
+### 啟動服務器
 
-
-### 訂閱
+```bash
+cd ~/scoop/apps/kafka/current/bin/windows/
+./zookeeper-server-start.bat ../../config/zookeeper.properties
+```
 
 ```powershell
 cd ~/scoop/apps/kafka/current/bin/windows/
+./kafka-server-start.bat ../../config/server.properties
+```
+
+
+
+### 創建主題(Topic)
+
+```bash
+cd ~/scoop/apps/kafka/current/bin/windows/
+./kafka-topics.bat --create --bootstrap-server localhost:9092 --replication-factor 1 --partitions 1 --topic gl-cnc-vibration 
+```
+
+
+
+### 刪除主題
+
+```bash
+cd ~/scoop/apps/kafka/current/bin/windows/
+./kafka-topics.bat --bootstrap-server localhost:9092 --delete --topic gl-cnc-vibration 
+```
+
+
+
+
+
+### 顯示所有主題
+
+```powershell
+cd ~/scoop/apps/kafka/current/bin/windows/
+./kafka-topics.bat --list --bootstrap-server localhost:9092
 ./kafka-topics.bat --list --bootstrap-server 10.176.44.171:9092
 ```
 
@@ -27,9 +60,21 @@ cd ~/scoop/apps/kafka/current/bin/windows/
 
 ### 發送訊息
 
+```bash
+cd ~/scoop/apps/kafka/current/bin/windows/
+./kafka-console-producer.bat --broker-list localhost:9092 --topic gl-cnc-vibration
+```
+
+
+
+
+
+### 接收訊息
+
 ```powershell
 cd ~/scoop/apps/kafka/current/bin/windows/
-./kafka-console-consumer.bat --bootstrap-server 10.176.44.171:9092 --topic gl-cnc-vibration --from-beginning
+./kafka-console-consumer.bat --bootstrap-server localhost:9092 --topic gl-cnc-vibration --from-beginning
+./kafka-console-consumer.bat --bootstrap-server localhost:9092 --topic gl-cnc-vibration
 ./kafka-console-consumer.bat --bootstrap-server 10.176.44.171:9092 --topic gl-cnc-vibration
 ```
 

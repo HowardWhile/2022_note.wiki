@@ -59,6 +59,8 @@ GRANT CREATE SESSION TO oracle;
 
 https://my.oschina.net/u/151615/blog/516257
 
+`listener.ora`
+
 ```sql
 LISTENER =
   (DESCRIPTION_LIST =
