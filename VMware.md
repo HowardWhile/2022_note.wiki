@@ -33,3 +33,17 @@ http://webnas.bhes.ntpc.edu.tw/wordpress/wp-content/uploads/2018/10/11.%E4%BB%A5
 ## 有關ESXi的網路設定
 ### NAT設定
 建議是使用軟路由[pfSense](pfSense.md)
+
+
+
+## 硬體版本不支援?
+
+![](pic/Pasted%20image%2020221230113100.png)
+
+如果出現這個問題的畫可以這樣解決
+
+![image-20221230113221642](pic/VMware/image-20221230113221642.png)
+
+![image-20221230113235745](pic/VMware/image-20221230113235745.png)
+
+跟改虛擬機的相容性
